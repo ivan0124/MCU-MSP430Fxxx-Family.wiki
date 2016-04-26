@@ -13,5 +13,17 @@ SCL:High
 </pre>
 ![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_2.png)
 
+* Data Valid
+<pre>
+SDA:High or Low
+SCL:High
+</pre>
+* Change Data
+<pre>
+SDA:High -> Low.  Low -> High
+SCL:Low
+</pre>
+![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_4.png)
+
 * Slave `ADDRESS` and `R/W`: The first bytes after `START`
 ![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_3.png)
