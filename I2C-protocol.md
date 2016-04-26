@@ -39,3 +39,6 @@ SCL:High
 
 * Slave `ADDRESS`(1-7 bits) and `R/W` (8th bit): The first bytes after `START`
 ![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_3.png)
+
+* READ/WRITE direction
+![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_5.png)
