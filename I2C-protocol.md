@@ -11,7 +11,7 @@ SDA:Low to High
 SCL:High
 </pre>
 </pre>
-![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_2.png)
+![image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_2.png)
 
 * Data Valid
 <pre>
@@ -23,7 +23,7 @@ SCL:High
 SDA:High -> Low.  Low -> High
 SCL:Low
 </pre>
-![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_4.png)
+![image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_4.png)
 
 * ACK ( 9th bit data)
 <pre>
@@ -38,7 +38,10 @@ SCL:High
 </pre>
 
 * Slave `ADDRESS`(1-7 bits) and `R/W` (8th bit): The first bytes after `START`
-![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_3.png)
+![image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_3.png)
 
 * READ/WRITE direction
-![Test: My test image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_5.png)
+![image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_5.png)
+
+* Sample Packets:
+![image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_6.png)
