@@ -45,3 +45,5 @@ SCL:High
 
 * Sample Packets:
 ![image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_6.png)
+![image link](http://139.162.35.49/image/MSP430Fxxx/I2C_20160426_7.png)
+
