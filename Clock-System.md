@@ -1,6 +1,7 @@
 ![image link](http://139.162.35.49/image/MSP430Fxxx/SystemClock_20160428_2.png)
 
-* `ACKL`,`SMCLK`, `MCLK` can specify `Source clock` by setting register `UCSCTL4`
+* `ACKL`,`SMCLK`, `MCLK` can generated from `Source clock` by setting register `UCSCTL4`
+* `Source clock` could be set as `XT1CLK`, `VLOCLK`, `REFOCLK`, [[DCOCLK]] or `XT2CLK`
 
 ![image link](http://139.162.35.49/image/MSP430Fxxx/SystemClock_20160428_4.png)
 * `DCOCLK = D*(N+1)*FLLREFCLK/n`
