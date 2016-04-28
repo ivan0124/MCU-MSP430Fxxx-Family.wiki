@@ -7,4 +7,4 @@ We check the below form and `DCOCLK` should meet the equation:
 ![image link](http://139.162.35.49/image/MSP430Fxxx/SystemClock_20160428_5.png)
 
 for `DCOCLK` frequency range detail, please check:
-[MSP430f5419a.pdf](http://139.162.35.49/image/MSP430Fxxx/MSP430f5419a.pdf) `5.20 DCO Frequency` in page 26
+[MSP430F5xx_UserGuide.pdf](http://139.162.35.49/image/MSP430Fxxx/MSP430F5xx_UserGuide.pdf) `5.4 UCS Registers`
