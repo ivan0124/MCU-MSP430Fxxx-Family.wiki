@@ -9,4 +9,4 @@
 * `DCOCLK = D*(N+1)*FLLREFCLK/n`
 * using register `UCSCTL1` to set `DCOCLK` frequency range
 * using register `UCSCTL2` to set `D` and `N` parameters
-* using register `UCSCTL3` to set `FLLREFCLK` and `n`
+* using register `UCSCTL3` to set [[FLLREFCLK]] and `n`
