@@ -5,3 +5,6 @@ We check the below figure and `DCOCLK` should meet the equation:
 `DCO frequency(5,0)max < DCOCLK < DCO frequency(5,31)min`. ===> 6MHz < 8MHz <  23.7MHz
 
 ![image link](http://139.162.35.49/image/MSP430Fxxx/SystemClock_20160428_5.png)
+
+for `DCOCLK` frequency range detail, please check:
+[MSP430f5419a.pdf](http://139.162.35.49/image/MSP430Fxxx/MSP430f5419a.pdf) `5.20 DCO Frequency` in page 26
