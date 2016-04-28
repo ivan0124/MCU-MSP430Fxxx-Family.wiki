@@ -1,4 +1,4 @@
-*Assume `DCOCLK` is `8MHz`. we should set `DCORSELx=5` which is bits in `UCSCTL1` register. 
+Assume `DCOCLK` is `8MHz`. we should set `DCORSELx=5` which is bits in `UCSCTL1` register. 
 
 We check the below figure and `DCOCLK` should meet the equation:
 
