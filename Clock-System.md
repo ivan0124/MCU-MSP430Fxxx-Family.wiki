@@ -1,4 +1,3 @@
 ![image link](http://139.162.35.49/image/MSP430Fxxx/SystemClock_20160428_1.png)
 
-* Source clock: `XT1CLK`, `VLOCLK`, `REFOCLK`, `DCOCLK`, `DCOCLKDIV`
-* Destination clock: `ACLK`, `SMCLK`, `MCLK`
+* `Destination clock` can specify `Source clock` by set register `UCSCTL4`
